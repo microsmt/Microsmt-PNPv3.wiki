@@ -25,10 +25,10 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-6.1.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-7.jpg" width="800" alt="alt">
 
-# P2 
-## Step 1  
-## Step 2 
-## Step 3
+# Step 4：Install 500mm 4020 aluminum profile. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-9.jpg" width="800" alt="alt">
+
+
 
 # P2 
 ## Step 1  
