@@ -12,6 +12,8 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-1.3.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-2.1.jpg" width="800" alt="alt">
 <br>
+<br>
+<br>
 ## Step 2
 1. Install 380mm 4020 aluminum profiles and 400mm 4020 aluminum profiles.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-1.3.jpg" width="800" alt="alt">
