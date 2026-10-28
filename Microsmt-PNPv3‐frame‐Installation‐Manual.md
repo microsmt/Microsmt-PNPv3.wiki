@@ -1,6 +1,7 @@
 # Introduction
 1. It is recommended to follow the assembly demonstration video for higher‑efficiency assembly. https://youtu.be/H-nkwTwpxRA
-2. it uses a simple high-level pulse trigger, so it can be directly controlled via OpenPnP’s ReferenceAutoFeeder. Therefore, it is suitable for all types of PNP machines.
+2. This manual provides step‑by‑step guidance for full assembly of the PNP‑V3 aluminum‑profile frame, covering frame structure, transmission components, linear guides, stepper motors and vision camera module.
+**Required Tools**: Hex key set, torque tool, cutting pliers.
 
 #Finished  frame
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
