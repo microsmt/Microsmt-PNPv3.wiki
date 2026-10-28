@@ -5,6 +5,7 @@
 # Finished  frame
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
 <br>
+
 # Aluminum profile assembly
 ## Step 1  
 1. Install 380mm 4020 aluminum profiles and 400mm 4020 aluminum profiles.
