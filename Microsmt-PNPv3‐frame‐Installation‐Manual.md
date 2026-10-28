@@ -1,5 +1,5 @@
 # Introduction
-1. Bing feeder V3 is a closed-loop transmission system. It uses the EESX676 photoelectric position switch to determine the sprocket position. All transmission errors during the gear set drive are eliminated at the final step and will not accumulate. Therefore, its precision is sufficient to support feeding 0201 resistors and capacitors.
+1. It is recommended to follow the assembly demonstration video for higher‑efficiency assembly. [[text](https://youtu.be/H-nkwTwpxRA)](url)
 2. it uses a simple high-level pulse trigger, so it can be directly controlled via OpenPnP’s ReferenceAutoFeeder. Therefore, it is suitable for all types of PNP machines.
 
 #Finished  frame
