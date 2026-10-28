@@ -9,7 +9,7 @@
 
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2617.jpg" width="800" alt="alt">
 
-# 3D‑printed parts
+# Aluminum profile assembly
 ## 3D parts  of  8-2/4mm  feeder
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2615.jpg" width="800" alt="alt">
 
