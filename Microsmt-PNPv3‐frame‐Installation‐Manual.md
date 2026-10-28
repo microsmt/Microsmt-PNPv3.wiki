@@ -6,13 +6,16 @@
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
 <br>
 # Aluminum profile assembly
-## 3D parts  
-### Parts List
+## Step 1  
+## Step 2 
+## Step 3 
 
-# P1
-## Assembly of the 
-### Parts List
+# P2 
+## Step 1  
+## Step 2 
+## Step 3
 
-# P2
-## Assembly of the 
-### Parts List
+# P2 
+## Step 1  
+## Step 2 
+## Step 3
