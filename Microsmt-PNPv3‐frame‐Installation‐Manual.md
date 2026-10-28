@@ -23,7 +23,7 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-4.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-5.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-6.1.jpg" width="800" alt="alt">
-
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-7.jpg" width="800" alt="alt">
 # P2 
 ## Step 1  
 ## Step 2 
