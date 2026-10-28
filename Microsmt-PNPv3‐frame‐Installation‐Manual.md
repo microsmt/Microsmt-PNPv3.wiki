@@ -35,9 +35,9 @@
 1. Install 500mm 2020 aluminum profiles.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-12.3.jpg" width="800" alt="alt">
 
-# Step 5
-1. Install 500mm 2020 aluminum profiles.
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-12.3.jpg" width="800" alt="alt">
+# Step 6
+1. Install B2 locking aluminum plate. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-13.jpg" width="800" alt="alt">
 
 # P2 
 ## Step 1  
