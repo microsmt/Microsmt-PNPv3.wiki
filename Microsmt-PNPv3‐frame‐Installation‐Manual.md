@@ -41,6 +41,11 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-14.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-15.jpg" width="800" alt="alt">
 
+# Step 7
+1. Install B5 locking aluminum plate. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-16.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-17.jpg" width="800" alt="alt">
+
 
 # P2 
 ## Step 1  
