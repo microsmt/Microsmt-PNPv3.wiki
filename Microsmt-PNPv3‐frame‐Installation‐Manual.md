@@ -7,6 +7,7 @@
 <br>
 # Aluminum profile assembly
 ## Step 1  
+1. Install 380mm 4020 aluminum profiles and 400mm 4020 aluminum profiles.
 ## Step 2 
 ## Step 3 
 
