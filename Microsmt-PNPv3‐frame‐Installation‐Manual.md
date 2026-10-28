@@ -1,5 +1,5 @@
 # Introduction
-1. It is recommended to follow the assembly demonstration video for higher‑efficiency assembly. (https://youtu.be/H-nkwTwpxRA)]
+1. It is recommended to follow the assembly demonstration video for higher‑efficiency assembly. https://youtu.be/H-nkwTwpxRA
 2. it uses a simple high-level pulse trigger, so it can be directly controlled via OpenPnP’s ReferenceAutoFeeder. Therefore, it is suitable for all types of PNP machines.
 
 #Finished  frame
