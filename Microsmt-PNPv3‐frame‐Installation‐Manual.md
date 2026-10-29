@@ -54,6 +54,14 @@
 1. Install 20T  synchronous wheel.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-19.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-22.jpg" width="800" alt="alt">
+
+# Step 10
+1. Install B3 locking aluminum plate (left side). 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-23.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-24.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-25.jpg" width="800" alt="alt">
+
+
 # P2 
 ## Step 1  
 ## Step 2 
