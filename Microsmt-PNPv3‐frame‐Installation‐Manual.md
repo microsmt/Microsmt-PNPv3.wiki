@@ -82,6 +82,13 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-33.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-35.jpg" width="800" alt="alt">
 
+# Step 16 
+1.Install Y-axis  linear guide rail.
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-36.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-37.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-38.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-39.jpg" width="800" alt="alt">
+
 # P2 
 ## Step 1  
 ## Step 2 
