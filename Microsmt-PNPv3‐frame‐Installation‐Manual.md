@@ -79,7 +79,6 @@
 
 # Step 15 
 1. Install the coupling and lock the synchronous shaft by  M4  scew. 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-32.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-33.jpg" width="800" alt="alt">
 
 # P2 
