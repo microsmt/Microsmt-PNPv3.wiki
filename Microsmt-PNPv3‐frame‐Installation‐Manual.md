@@ -50,6 +50,10 @@
 1. Install 550mm 4020 aluminum profile. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-18.3.jpg" width="800" alt="alt">
 
+# Step 9
+1. Install 20T  synchronous wheel.
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-19.jpg" width="800" alt="alt">
+
 # P2 
 ## Step 1  
 ## Step 2 
