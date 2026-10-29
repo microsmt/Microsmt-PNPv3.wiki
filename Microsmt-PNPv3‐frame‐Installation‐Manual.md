@@ -73,6 +73,10 @@
 1. ：Install dual axis motor and 40T synchronous wheel(right side).
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-29.1.jpg" width="800" alt="alt">
 
+# Step 14 
+1. Install 8mm synchronous shaft and 40T synchronous wheel（left）.
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-31.jpg" width="800" alt="alt">
+
 # P2 
 ## Step 1  
 ## Step 2 
