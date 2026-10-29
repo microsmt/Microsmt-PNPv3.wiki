@@ -53,7 +53,7 @@
 # Step 9
 1. Install 20T  synchronous wheel.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-19.jpg" width="800" alt="alt">
-
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-22.jpg" width="800" alt="alt">
 # P2 
 ## Step 1  
 ## Step 2 
