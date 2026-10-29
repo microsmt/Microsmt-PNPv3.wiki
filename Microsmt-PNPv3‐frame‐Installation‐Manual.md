@@ -61,6 +61,11 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-24.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-25.jpg" width="800" alt="alt">
 
+# Step 11
+1. Install  20T  synchronous wheel and  M3 * 20  Standoffs.
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-26.jpg" width="800" alt="alt">
+
+
 
 # P2 
 ## Step 1  
