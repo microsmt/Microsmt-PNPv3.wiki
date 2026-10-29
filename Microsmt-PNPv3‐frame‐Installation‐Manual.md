@@ -65,6 +65,10 @@
 1. Install  20T  synchronous wheel and  M3 * 20  Standoffs.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-26.jpg" width="800" alt="alt">
 
+# Step 12 
+1. Install B3 locking aluminum plate (right side). 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-28.jpg" width="800" alt="alt">
+
 
 
 # P2 
