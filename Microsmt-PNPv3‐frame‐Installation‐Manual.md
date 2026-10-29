@@ -69,7 +69,9 @@
 1. Install B3 locking aluminum plate (right side). 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-28.jpg" width="800" alt="alt">
 
-
+# Step 13 
+1. ：Install dual axis motor and 40T synchronous wheel(right side).
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-29.1.jpg" width="800" alt="alt">
 
 # P2 
 ## Step 1  
