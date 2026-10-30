@@ -1,4 +1,4 @@
-# Microsmt PNPv3 Documentation
-This document explains how to install the PNPv3.
-* [Microsmt PNPv3-electric-Installation-Manual](https://github.com/microsmt/Microsmt-PNPv3/wiki/Microsmt PNPv3‐electric‐Installation‐Manual)
-* [Microsmt PNPv3-electric-Installation-Manual](https://github.com/microsmt/Microsmt-PNPv3/wiki/Microsmt-PNPv3-electric-Installation-Manual)
+# Bing-feeder  Documentation
+This document explains how to install the Bing Feeder (V3 and H485 versions) and their controllers.
+* [Bing-feeder-V3-Installation-Manual](https://github.com/microsmt/Bing-feeder/wiki/Bing-feeder-V3-Installation-Manual)
+* [Bing-feeder-V485-Installation-Manual](https://github.com/microsmt/Bing-feeder/wiki/Bing-feeder-V485-Installation-Manual)
