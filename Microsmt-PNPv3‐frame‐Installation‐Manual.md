@@ -97,6 +97,14 @@
 1.Install B3 aluminum plate (belt locked). (B022)
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-43.jpg" width="800" alt="alt">
 
+# Step 19 
+1.Install 563mm 4020 aluminum profile. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-45.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-47.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-48.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-49.jpg" width="800" alt="alt">
+
+
 # P2 
 ## Step 1  
 ## Step 2 
