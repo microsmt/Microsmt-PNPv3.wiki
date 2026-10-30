@@ -93,7 +93,9 @@
 1.Install B4 aluminum plate(belt locked). 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-41.jpg" width="800" alt="alt">
 
-
+# Step 18 
+1.Install B3 aluminum plate (belt locked). (B022)
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-43.jpg" width="800" alt="alt">
 
 # P2 
 ## Step 1  
