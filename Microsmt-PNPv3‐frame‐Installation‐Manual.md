@@ -3,7 +3,7 @@
 2. It is recommended to follow the assembly demonstration video for higher‑efficiency assembly. https://youtu.be/H-nkwTwpxRA
 
 # Finished  frame
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-81.jpg" width="800" alt="alt">
 
 
 # Aluminum profile assembly
@@ -137,6 +137,10 @@
 1.   Install the y-axis belt& the x-axis belt
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-80-7.jpg" width="800" alt="alt">
 
+
+## Step 27
+1.   Install the 2020 aluminum profile for placing the feeder.
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-80-7.jpg" width="800" alt="alt">
 
 ## P2 
 ## Step 1  
