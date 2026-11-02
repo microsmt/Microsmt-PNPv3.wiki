@@ -40,6 +40,7 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-13.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-14.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-15.jpg" width="800" alt="alt">
+
 ## Step 6.1
 1. Upgrade the belt tensioner.
    
