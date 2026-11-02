@@ -117,11 +117,11 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-68-1.jpg" width="800" alt="alt">
 
 ## Step 23
-1.  Install the top camera. . 
+1.  Install the top camera. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-74.jpg" width="800" alt="alt">
 
 ## Step 24
-1.  Install the top camera. . 
+1.   Install X-axis linear guide rail.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-76.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-76-1.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-76-2.jpg" width="800" alt="alt">
