@@ -36,13 +36,15 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-12.3.jpg" width="800" alt="alt">
 
 ## Step 6  
-1. Install B2 locking aluminum plate. 
+1. Install B2 locking aluminum plate.  
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-13.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-14.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-15.jpg" width="800" alt="alt">
 
 ## Step 6.1 Upgrade the tensioner 
-1. Upgrade the belt tensioner.
+1. When you select "Upgrade-Aluminum tensioner," you should refer to Step 6 and Step 18 to install the X-axis and Y-axis tensioners. They are generally the same. In this step, we introduce how to install the timing pulley and belt so that they have a tensioning function.  [Please also refer to the tensioner installation video](https://youtu.be/qQvZ9iyhFJ0)
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-13.jpg" width="800" alt="alt">
+
    
 ## Step 7
 1. Install B5 locking aluminum plate. 
