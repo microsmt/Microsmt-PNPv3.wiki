@@ -133,7 +133,9 @@
 1.   Install X-axis motor and 40T synchronous wheel. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-77.jpg" width="800" alt="alt">
 
-
+## Step 26
+1.   Install the y-axis belt& the x-axis belt
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-80-7.jpg" width="800" alt="alt">
 
 
 ## P2 
