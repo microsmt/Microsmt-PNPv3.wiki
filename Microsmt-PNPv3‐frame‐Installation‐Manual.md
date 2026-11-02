@@ -108,8 +108,13 @@
 1. Install the 20T synchronous wheel and M3 * 20 Standoffs for the X-axis. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-63.jpg" width="800" alt="alt">
 
+# Step 21
+1. Install synchronous wheel limit washer. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-63.jpg" width="800" alt="alt">
 
-
+# Step 21
+1. Install synchronous wheel limit washer. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-64.jpg" width="800" alt="alt">
 
 # P2 
 ## Step 1  
