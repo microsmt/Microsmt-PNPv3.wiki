@@ -114,7 +114,7 @@
 
 ## Step 22 
 1. Install the Guide  limit buckle Guide  for the x-axis . 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-68—1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-68-1.jpg" width="800" alt="alt">
 
 
 ## P2 
