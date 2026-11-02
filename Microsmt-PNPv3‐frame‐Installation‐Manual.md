@@ -144,7 +144,6 @@
 
 
 ## Step 27
-1.   Install the 2020 aluminum profile for placing the feeder.
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-80-7.jpg" width="800" alt="alt">
-
+1.   Install the 500mm 2020 aluminum profile for placing the feeder. ————————————The 500mm 2020 aluminum profile is installed in the last step. Before that, you can use it as a ruler to check whether each part of the frame is the standard 500mm width.    
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-83.jpg" width="800" alt="alt">
 ## END
