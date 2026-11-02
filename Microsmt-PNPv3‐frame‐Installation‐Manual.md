@@ -43,7 +43,7 @@
 
 ## Step 6.1 Upgrade the tensioner 
 1. When you select "Upgrade-Aluminum tensioner," you should refer to Step 6 and Step 18 to install the X-axis and Y-axis tensioners. They are generally the same. In this step, we introduce how to install the timing pulley and belt so that they have a tensioning function. Please refer to the video as well. [Installation video](https://youtu.be/qQvZ9iyhFJ0)
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-13.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-82-7.jpg" width="800" alt="alt">
 
    
 ## Step 7
