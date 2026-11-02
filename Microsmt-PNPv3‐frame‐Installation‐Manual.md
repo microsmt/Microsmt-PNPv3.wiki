@@ -129,6 +129,10 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-76-4.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-76-6.jpg" width="800" alt="alt">
 
+## Step 25
+1.   Install X-axis motor and 40T synchronous wheel. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-76.jpg" width="800" alt="alt">
+
 
 
 
