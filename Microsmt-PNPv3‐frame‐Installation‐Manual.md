@@ -105,7 +105,7 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-49.jpg" width="800" alt="alt">
 
 # Step 20
-1. Install the 20T synchronous wheel and M3 * 20 copper nut for the X-axis. 
+1. Install the 20T synchronous wheel and M3 * 20 Standoffs for the X-axis. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-63.jpg" width="800" alt="alt">
 
 
