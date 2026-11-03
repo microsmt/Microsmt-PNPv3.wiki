@@ -49,9 +49,7 @@
 
 ## Step 2
 1. Install   x-axis  tank chain. 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-9.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-10.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-11.1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-3.jpg" width="800" alt="alt">
 
 ## Step 5
 1. Install 500mm 2020 aluminum profiles.
