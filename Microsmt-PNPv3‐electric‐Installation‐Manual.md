@@ -44,11 +44,6 @@
 23. Mounter cover.STL     1pcs  \
 24. Vertical detection board.STL     1pcs 
 ## Step 1 
-1. Install 400mm 2020 aluminum profiles.
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-3.1.jpg" width="800" alt="alt">
-
-
-## Step 1 
 1. Install solenoid valve.  
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-2.jpg" width="800" alt="alt">
 
