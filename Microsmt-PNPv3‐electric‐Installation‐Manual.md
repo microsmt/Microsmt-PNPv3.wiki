@@ -8,7 +8,7 @@
 # Print all 3D accessories
 
 2.1item and 2.2 Item  are alternatives. If your printer is large enough, you can choose 2.1 item.\
-20 item is not essential either.
+23 item is not essential either.
 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-4.jpg" width="800" alt="alt">
