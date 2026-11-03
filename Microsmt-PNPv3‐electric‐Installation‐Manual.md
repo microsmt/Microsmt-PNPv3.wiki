@@ -6,7 +6,11 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-81.jpg" width="800" alt="alt">
 
 ## Step 1  
-1. Print all 3D accessories according to the quantities in the list.
+1. Print all 3D accessories according to the quantities in the list. 
+&
+1 and 2 are alternatives—you can choose one of the two. If your printer is large enough, you can choose 2.
+
+20 Item 20 is not essential either.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
 
 
