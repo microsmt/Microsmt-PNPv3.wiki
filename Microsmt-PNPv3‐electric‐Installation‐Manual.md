@@ -8,7 +8,7 @@
 # Print all 3D accessories
 
 2.1 item and 2.2 Item  are alternatives. If your printer is large enough, you can choose 2.1 item.\
-8.2 item — used for mounting the silent vacuum pump.\
+8.2 item — used for mounting the Low noise vacuum pump.\  
 23 item is not essential .\
 
 
