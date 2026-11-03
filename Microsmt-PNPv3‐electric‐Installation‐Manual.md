@@ -5,8 +5,7 @@
 # Finished  machine
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-81.jpg" width="800" alt="alt">
 
-## Step 1  
-1. Print all 3D accessories according to the quantities in the list. 
+# Print all 3D accessories
 
 1 item and 2 Item  are alternatives. If your printer is large enough, you can choose 2 item.
 
