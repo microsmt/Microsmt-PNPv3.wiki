@@ -18,8 +18,8 @@
 2. Moutherboard fixing plate          1PCS                       
 3. Homing  fiducial                              1PCS                        
 4. PCB bracket                                    4PCS
-5.1  CP45 nozzle  rack   left            1PCS
-5.2  CP45 nozzle  rack   right          1PCS
+5. 1  CP45 nozzle  rack   left            1PCS
+5. 2  CP45 nozzle  rack   right          1PCS
 6. Switch power hook                       2PCS
 7. Top camera fixing plate               1PCS
 8. Vacuum pump retainer plate        2PCS
