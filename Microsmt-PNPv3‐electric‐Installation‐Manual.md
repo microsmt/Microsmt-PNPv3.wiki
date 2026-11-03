@@ -47,8 +47,8 @@
 1. Install solenoid valve.  
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-2.jpg" width="800" alt="alt">
 
-## Step 4
-1. Install 500mm 4020 aluminum profile. 
+## Step 2
+1. Install   x-axis  tank chain. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-9.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-10.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-11.1.jpg" width="800" alt="alt">
