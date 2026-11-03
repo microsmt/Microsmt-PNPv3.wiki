@@ -14,27 +14,33 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-4.jpg" width="800" alt="alt">
 
-1. Moutherboard  hook                    4PCS
-2. Moutherboard fixing plate          1PCS                       
-3. Homing  fiducial                              1PCS                        
-4. PCB bracket                                    4PCS
-5.  CP45 nozzle(5.1 left  5.2  right)         2PCS
-6. Switch power hook                       2PCS
-7. Top camera fixing plate               1PCS
-8. Vacuum pump retainer plate        2PCS
-9. X-axis anti-collision                    1PCS
-10. X-axis endstop  striker              1PCS
-11. X-axis endstop switch  Fixing plate         1PCS
-12. Y-axis drag chain hook                 2PCS
-13. Y-axis endstop  striker                   1PCS
-14. Y-axis endstop switch  Fixing plate       1PCS
-15. Z-axis endstop  striker                         1PCS
-16. Z-axis motor cover plate                    1PCS
-17. AC power socket board                       1PCS
-18. MEGA2560 BOX   1PCS
-19. Synchronous wheel limit    6PCS
-20. Vertical detection board   1PCS
-21. Mounter cover  1PCS
+1.1. Bottom camera fixing plate-V2.1.STL      1pcs         
+1.2. Bottom camera trim cover-V2.1.STL      1pcs 
+1.3. Bottom camera trim cover-V2.1.STL    1pcs 
+2.1. motherboard fixing plate.STL   1pcs 
+2.2. motherboard hook.STL   4pcs 
+3. Homing fiducial.STL   1pcs 
+4. PCB bracket.STL   4pcs 
+6. Switch power hook.STL     2pcs 
+7. Top camera fixing plate.STL    1pcs 
+8. Vacuum pump retainer plate.STL    2pcs 
+9. X-axis anti-collision.STL     1pcs 
+10. X-axis endstop striker.STL      1pcs 
+11. X-axis endstop switch Fixing plate.STL     1pcs 
+12. Y-axis drag chain hook.STL     2pcs 
+13. Y-axis endstop striker.STL      1pcs 
+14. Y-axis endstop switch Fixing plate.STL    1pcs 
+15. Z-axis endstop striker.STL       1pcs 
+16. Z-axis motor cover plate.STL      1pcs 
+17. AC power socket board.STL      1pcs 
+18. MEGA2560 BOX.STL     1pcs 
+19. Synchronous wheel limit.STL      6pcs 
+20. CP45 nozzle rack-left.STL     1pcs 
+21. CP45 nozzle rack-right.STL      1pcs 
+22. CP45 nozzle holder clamps.stl       1pcs 
+23. mounter cover.STL     1pcs 
+24. Vertical detection board.STL     1pcs 
+
 
 
 
