@@ -55,8 +55,11 @@
 1. Install   y-axis tank chain. ( (Only 26-29 links are needed).
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-4-4.jpg" width="800" alt="alt">
 
-## Step 6  
-1. Install B2 locking aluminum plate.  
+## Step 4  
+1.  Install the bottom camera.  
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-5-6.jpg" width="800" alt="alt">
+
+
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-13.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-14.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-15.jpg" width="800" alt="alt">
