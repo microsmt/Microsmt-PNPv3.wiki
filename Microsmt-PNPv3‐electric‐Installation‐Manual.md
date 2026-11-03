@@ -10,8 +10,8 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
 
 
-1. moutherboard  hook                    4PCS
-2. moutherboard fixing plate          1PCS                       
+1. Moutherboard  hook                    4PCS
+2. Moutherboard fixing plate          1PCS                       
 3. Homing  fiducial                              1PCS                        
 4. PCB bracket                                    4PCS
 5.1  CP45 nozzle  rack   left            1PCS
@@ -31,7 +31,7 @@
 18. MEGA2560 BOX   1PCS
 19. Synchronous wheel limit    6PCS
 20. Vertical detection board   1PCS
-21. mounter cover  1PCS
+21. Mounter cover  1PCS
 
 
 
