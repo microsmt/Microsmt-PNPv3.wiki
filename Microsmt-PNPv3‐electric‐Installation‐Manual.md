@@ -66,7 +66,7 @@
 
 
 ## Step 6
-1. Install motherboard fixing plate 
+1. Install motherboard fixing plate. Your 3D printer might not be big enough, so just print four 2.2-motherboard hooks instead to serve its purpose.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-7-1.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-7-4.jpg" width="400" alt="alt">
    
