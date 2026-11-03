@@ -43,11 +43,7 @@
 22. CP45 nozzle holder clamps.stl       1pcs \
 23. Mounter cover.STL     1pcs  \
 24. Vertical detection board.STL     1pcs 
-
-
-
-
-## Step 2 
+## Step 1 
 1. Install 400mm 2020 aluminum profiles.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-3.1.jpg" width="800" alt="alt">
 
