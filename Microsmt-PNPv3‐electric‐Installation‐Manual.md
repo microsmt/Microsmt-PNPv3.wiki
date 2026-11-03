@@ -7,8 +7,11 @@
 
 # Print all 3D accessories
 
-2.1item and 2.2 Item  are alternatives. If your printer is large enough, you can choose 2.1 item.\
-23 item is not essential either.
+2.1 item and 2.2 Item  are alternatives. If your printer is large enough, you can choose 2.1 item.\
+8.2 item — used for mounting the silent vacuum pump.\
+23 item is not essential .\
+
+
 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-4.jpg" width="800" alt="alt">
@@ -22,7 +25,7 @@
 4. PCB bracket.STL   4pcs \
 6. Switch power hook.STL     2pcs \
 7. Top camera fixing plate.STL    1pcs \
-8.1. Vacuum pump retainer plate.STL    1pcs \
+8.1. Vacuum pump retainer plate.STL    2pcs \
 8.2. retainer plate(for Upgrade-Low noise vacuum pump).STL    1pcs \
 9. X-axis anti-collision.STL     1pcs \
 10. X-axis endstop striker.STL      1pcs \
