@@ -22,7 +22,8 @@
 4. PCB bracket.STL   4pcs \
 6. Switch power hook.STL     2pcs \
 7. Top camera fixing plate.STL    1pcs \
-8. Vacuum pump retainer plate.STL    2pcs \
+8.1. Vacuum pump retainer plate.STL    1pcs \
+8.2. retainer plate(for Upgrade-Low noise vacuum pump).STL    1pcs \
 9. X-axis anti-collision.STL     1pcs \
 10. X-axis endstop striker.STL      1pcs \
 11. X-axis endstop switch Fixing plate.STL     1pcs \
