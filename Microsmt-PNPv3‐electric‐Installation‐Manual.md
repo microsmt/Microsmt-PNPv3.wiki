@@ -12,7 +12,7 @@
 20 item is not essential either.
 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
-
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-4.jpg" width="800" alt="alt">
 
 1. Moutherboard  hook                    4PCS
 2. Moutherboard fixing plate          1PCS                       
