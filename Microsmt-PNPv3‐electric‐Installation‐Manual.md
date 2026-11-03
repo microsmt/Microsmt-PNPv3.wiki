@@ -48,11 +48,11 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-2-8.jpg" width="800" alt="alt">
 
 ## Step 2
-1. Install   x-axis  tank chain. 
+1. Install   x-axis  tank chain. (Only 32–36 links are needed).
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-3.jpg" width="800" alt="alt">
 
 ## Step 3
-1. Install   y-axis tank chain. 
+1. Install   y-axis tank chain. ( (Only 26-29 links are needed).
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-4-4.jpg" width="800" alt="alt">
 
 ## Step 6  
