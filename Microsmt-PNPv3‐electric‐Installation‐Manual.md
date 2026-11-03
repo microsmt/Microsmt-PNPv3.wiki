@@ -19,14 +19,14 @@
 1.1. Bottom camera fixing plate-V2.1.STL      1pcs  
 1.2. Bottom camera trim cover-V2.1.STL      1pcs \
 1.3. Bottom camera trim cover-V2.1.STL    1pcs \
-2.1. motherboard fixing plate.STL   1pcs \
-2.2. motherboard hook.STL   4pcs \
+2.1. Motherboard fixing plate.STL   1pcs \
+2.2. Motherboard hook.STL   4pcs \
 3. Homing fiducial.STL   1pcs \
 4. PCB bracket.STL   4pcs \
 6. Switch power hook.STL     2pcs \
 7. Top camera fixing plate.STL    1pcs \
 8.1. Vacuum pump retainer plate.STL    2pcs \
-8.2. retainer plate(for Upgrade-Low noise vacuum pump).STL    1pcs \
+8.2. Retainer plate(for Upgrade-Low noise vacuum pump).STL    1pcs \
 9. X-axis anti-collision.STL     1pcs \
 10. X-axis endstop striker.STL      1pcs \
 11. X-axis endstop switch Fixing plate.STL     1pcs \
@@ -41,7 +41,7 @@
 20. CP45 nozzle rack-left.STL     1pcs \
 21. CP45 nozzle rack-right.STL      1pcs \
 22. CP45 nozzle holder clamps.stl       1pcs \
-23. mounter cover.STL     1pcs  \
+23. Mounter cover.STL     1pcs  \
 24. Vertical detection board.STL     1pcs 
 
 
