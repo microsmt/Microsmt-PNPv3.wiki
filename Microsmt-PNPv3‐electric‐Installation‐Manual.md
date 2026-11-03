@@ -16,6 +16,7 @@
 
 1.1. Bottom camera fixing plate-V2.1.STL      1pcs         
 1.2. Bottom camera trim cover-V2.1.STL      1pcs 
+
 1.3. Bottom camera trim cover-V2.1.STL    1pcs 
 2.1. motherboard fixing plate.STL   1pcs 
 2.2. motherboard hook.STL   4pcs 
