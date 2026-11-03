@@ -8,6 +8,7 @@
 ## Step 1  
 1. Print all 3D accessories according to the quantities in the list.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
+
 &
 1. moutherboard  hook                    4PCS
 2. moutherboard fixing plate          1PCS                       
