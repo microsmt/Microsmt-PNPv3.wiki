@@ -38,7 +38,7 @@
 21. CP45 nozzle rack-right.STL      1pcs \
 22. CP45 nozzle holder clamps.stl       1pcs \
 23. mounter cover.STL     1pcs  \
-24. Vertical detection board.STL     1pcs \
+24. Vertical detection board.STL     1pcs 
 
 
 
