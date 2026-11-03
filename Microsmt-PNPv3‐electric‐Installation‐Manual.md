@@ -8,9 +8,9 @@
 ## Step 1  
 1. Print all 3D accessories according to the quantities in the list. 
 
-1 item and 2 Item  are alternatives.  you can choose one of the two. If your printer is large enough, you can choose 2 item.
+1 item and 2 Item  are alternatives. If your printer is large enough, you can choose 2 item.
 
-20 item 20 is not essential either.
+20 item is not essential either.
 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
 
