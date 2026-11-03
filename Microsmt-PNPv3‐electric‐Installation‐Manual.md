@@ -62,7 +62,7 @@
 
 ## Step 5  
 1.  Install  X-axis anti-collision . Y-axis endstop  striker. Y-axis endstop switch  Fixing plate. X-axis endstop switch  Fixing plate。 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-6-8.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-6-9.jpg" width="800" alt="alt">
 
 
 ## Step 6.1 Upgrade the tensioner 
