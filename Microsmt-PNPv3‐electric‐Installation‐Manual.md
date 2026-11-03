@@ -48,12 +48,9 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-3.1.jpg" width="800" alt="alt">
 
 
-## Step 3 
-1. Install B5 locking aluminum plate. 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-4.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-5.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-6.1.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-7.jpg" width="800" alt="alt">
+## Step 1 
+1. Install solenoid valve.  
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-2.jpg" width="800" alt="alt">
 
 ## Step 4
 1. Install 500mm 4020 aluminum profile. 
