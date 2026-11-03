@@ -7,7 +7,7 @@
 
 ## Step 1  
 1. Print all 3D accessories according to the quantities in the list. 
-&
+
 1 and 2 are alternatives—you can choose one of the two. If your printer is large enough, you can choose 2.
 
 20 Item 20 is not essential either.
