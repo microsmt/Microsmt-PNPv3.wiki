@@ -13,7 +13,7 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-3.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-1-4.jpg" width="800" alt="alt">
 
-1.1. Bottom camera fixing plate-V2.1.STL      1pcs  \    
+1.1. Bottom camera fixing plate-V2.1.STL      1pcs  
 1.2. Bottom camera trim cover-V2.1.STL      1pcs \
 1.3. Bottom camera trim cover-V2.1.STL    1pcs \
 2.1. motherboard fixing plate.STL   1pcs \
