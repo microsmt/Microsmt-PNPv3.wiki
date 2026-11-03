@@ -45,7 +45,7 @@
 24. Vertical detection board.STL     1pcs 
 ## Step 1 
 1. Install solenoid valve.  
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-2.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8.jpg" width="800" alt="alt">
 
 ## Step 2
 1. Install   x-axis  tank chain. 
