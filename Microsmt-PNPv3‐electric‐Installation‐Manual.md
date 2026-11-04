@@ -75,8 +75,8 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8-12.jpg" width="800" alt="alt">
 
 ## Step 8
-1. Install 550mm 4020 aluminum profile. 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-18.3.jpg" width="800" alt="alt">
+1. Install feeder controller MEGA2560 . 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-11.jpg" width="800" alt="alt">
 
 ## Step 9
 1. Install 20T  synchronous wheel.
