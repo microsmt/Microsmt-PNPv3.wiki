@@ -80,7 +80,7 @@
 
 ## Step 9
 1. Install  motherboard.
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-12.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-13.jpg" width="800" alt="alt">
 
 ## Step 10
 1. Install B3 locking aluminum plate (left side). 
