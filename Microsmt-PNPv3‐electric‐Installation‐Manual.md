@@ -102,8 +102,8 @@ Include:
 * X-min position sensor cable 215mm*1 
 * Tip1: Please refer to the video to place cable. 
 * Tip2: At the same time, put the 125cm  X motor cable inside Y-axis tank chain. 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-26.jpg" width="800" alt="alt">
-
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-15-1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-15-2.jpg" width="800" alt="alt">
 ## Step 12 
 1. Install B3 locking aluminum plate (right side). 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-28.jpg" width="800" alt="alt">
