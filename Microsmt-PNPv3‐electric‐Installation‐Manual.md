@@ -119,5 +119,9 @@ Tip:  Please refer to the video to place cable.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-18-2.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-18-3.jpg" width="800" alt="alt">
 
+## Step 13 
+1.Install the Y-axis position sensor and its cable.  
+Tip:  Please refer to the video to place cable. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-19-1.jpg" width="800" alt="alt">
 
 ## END
