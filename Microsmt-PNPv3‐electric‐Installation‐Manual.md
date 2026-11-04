@@ -79,9 +79,8 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-11.jpg" width="800" alt="alt">
 
 ## Step 9
-1. Install 20T  synchronous wheel.
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-19.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-22.jpg" width="800" alt="alt">
+1. Install Install motherboard.
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-12.jpg" width="800" alt="alt">
 
 ## Step 10
 1. Install B3 locking aluminum plate (left side). 
