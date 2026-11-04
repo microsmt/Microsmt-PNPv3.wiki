@@ -84,7 +84,7 @@
 
 ## Step 10
 1. Preparing to install cable  and  air tube.. 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-14-1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-14-2.jpg" width="800" alt="alt">
 
 ## Step 11
 1. Install  20T  synchronous wheel and  M3 * 20  Standoffs.
