@@ -107,21 +107,26 @@ Include:
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-15-2.jpg" width="800" alt="alt">
 
 ## Step 12 
-1.Place the X-axis motor cable.  
+1.Place the X motor cable.  
 Tip:  Please refer to the video to place cable. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-17-1.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-17-2.jpg" width="800" alt="alt">
 
 ## Step 13 
-1.Install the x-axis position sensor and its cable.  
+1.Install the X min position sensor and its cable.  
 Tip:  Please refer to the video to place cable. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-18-1.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-18-2.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-18-3.jpg" width="800" alt="alt">
 
 ## Step 13 
-1.Install the Y-axis position sensor and its cable.  
+1.Install the Y min position sensor and its cable.  
 Tip:  Please refer to the video to place cable. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-19-1.jpg" width="800" alt="alt">
 
+## Step 13 
+1.Install the Z min  position sensor and its cable.
+Tip:  Please refer to the video to place cable. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-20-1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-20-2.jpg" width="800" alt="alt">
 ## END
