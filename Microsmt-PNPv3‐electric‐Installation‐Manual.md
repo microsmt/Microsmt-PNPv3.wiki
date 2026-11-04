@@ -89,7 +89,7 @@
 ## Step 11
 
 1.  Install cable and air tube for mounter head.  
-
+Tip:  Please refer to the video to place cable. 
 Include:   
 *  Z motor cable 215cm * 1 
 * N1 motor cable 215cm *1 
