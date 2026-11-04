@@ -2,3 +2,4 @@
 This document explains how to install the PNPv3.
 * [Microsmt-PNPv3‐frame‐Installation‐Manual](https://github.com/microsmt/Microsmt-PNPv3/wiki/Microsmt-PNPv3‐frame‐Installation‐Manual)
 * [Microsmt-PNPv3‐electric‐Installation‐Manual](https://github.com/microsmt/Microsmt-PNPv3/wiki/Microsmt-PNPv3‐electric‐Installation‐Manual)
+* [Microsmt-pnpboard_v1.7_manual ](https://github.com/microsmt/Microsmt-PNPv3/blob/main/microsmt_pnpboard_v1.7_manual%2020241129.pdf)
