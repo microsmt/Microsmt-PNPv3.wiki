@@ -3,7 +3,7 @@
 2. It is recommended to follow the assembly demonstration video for higher‑efficiency assembly. https://youtu.be/H-nkwTwpxRA
 
 # Finished  machine
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-81.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-25-1.jpg" width="800" alt="alt">
 
 # Print all 3D accessories
 
