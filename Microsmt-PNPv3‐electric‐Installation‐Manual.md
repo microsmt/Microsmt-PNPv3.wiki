@@ -87,10 +87,14 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-14-2.jpg" width="800" alt="alt">
 
 ## Step 11
+
 1.  Install cable and air tube for mounter head.  
-Include:\  
+
+Include: \  
 Z motor cable 215cm * 1 \ 
+
 N1 motor cable 215cm *1 \ 
+
 N2 motor cable 215cm *1 \
 Solenoid valve cable 215cm *2 \
 Top LED cable 215cm*1 \ 
