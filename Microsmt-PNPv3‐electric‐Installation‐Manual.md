@@ -152,8 +152,8 @@ connection.
 
 ## Step 17
 1. Place aluminum alloy platform. 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-24-1.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-24-2.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-24-3.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-24-4.jpg" width="800" alt="alt">
 
 
 ## END
