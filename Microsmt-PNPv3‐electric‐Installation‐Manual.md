@@ -129,4 +129,33 @@ Tip:  Please refer to the video to place cable.
 Tip:  Please refer to the video to place cable. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-20-1.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-20-2.jpg" width="800" alt="alt">
+
+
+## Step 14 
+1.Install Z-axis endstop  striker. 
+Tip:  Please refer to the video to place cable. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-21-1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-21-2.jpg" width="800" alt="alt">
+
+## Step 15
+1.Connect air tube. 
+Tip:  Please refer to the video to place cable. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-22-1.jpg" width="800" alt="alt">
+
+## Step 16
+1.Connect all cables to the motherboard. 
+Tip 1: You need to read the motherboard manual to complete this step. 
+Tip 2: 24VDC has reverse connection protection, you don't have to worry about reverse 
+connection. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-23-1.jpg" width="800" alt="alt">
+
+
+## Step 17
+1. Place aluminum alloy platform. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-24-1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-24-2.jpg" width="800" alt="alt">
+
+
 ## END
+
+
