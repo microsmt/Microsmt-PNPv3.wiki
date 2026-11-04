@@ -71,9 +71,8 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-7-4.jpg" width="400" alt="alt">
    
 ## Step 7
-1. Install B5 locking aluminum plate. 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-16.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-17.jpg" width="800" alt="alt">
+1. Install AC power socket,MW Switching Power Supply, vacuum pump.
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8-12.jpg" width="800" alt="alt">
 
 ## Step 8
 1. Install 550mm 4020 aluminum profile. 
