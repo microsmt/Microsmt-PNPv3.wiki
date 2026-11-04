@@ -83,10 +83,8 @@
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-13.jpg" width="800" alt="alt">
 
 ## Step 10
-1. Install B3 locking aluminum plate (left side). 
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-23.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-24.jpg" width="800" alt="alt">
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-1028-25.jpg" width="800" alt="alt">
+1. Preparing to install cable  and  air tube.. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-14-1.jpg" width="800" alt="alt">
 
 ## Step 11
 1. Install  20T  synchronous wheel and  M3 * 20  Standoffs.
