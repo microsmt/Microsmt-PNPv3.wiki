@@ -16,7 +16,8 @@
 1.  Select serial port  . https://youtu.be/P4USYtvl7yI
 
 ## Step 5
-1.  Attempt to return to zero   . https://youtu.be/P4USYtvl7yI
+1.  Attempt to return to zero   . https://youtu.be/P4USYtvl7yI.  
+ If it fails, there may be two reasons. The first is that the camera's focus is incorrect and the coordinates cannot be seen clearly. If this is the reason, please complete step 6 first. The second reason may be that the diameter calculated from the factory configuration data differs too much from 1 mm, making it impossible to recognize the homing coordinates. If this is the reason, please complete step 10 first.
 
 ## Step 6
 1.  Adjusting the Focus  of the Top Camera  . https://youtu.be/P4USYtvl7yI. 
