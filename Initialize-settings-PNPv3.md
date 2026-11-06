@@ -4,7 +4,8 @@
 3. The video is a very important reference.https://youtu.be/P4USYtvl7yI
 
 ## Step 1  
-1. Software version. OpenPnP software is backward compatible, so please download and install the latest version of OpenPnP.
+1. Software version. 
+* OpenPnP software is backward compatible, so please download and install the latest version of OpenPnP.
 
 ## Step 2
 1.  Copy  Configuration Files . https://youtu.be/P4USYtvl7yI.  
