@@ -22,8 +22,8 @@ Due to bandwidth limitations, the two cameras cannot use the same USB hub. There
  If it fails, there may be two reasons. The first is that the camera's focus is incorrect and the coordinates cannot be seen clearly. If this is the reason, please complete step 6 first. The second reason may be that the diameter calculated from the factory configuration data differs too much from 1 mm, making it impossible to recognize the homing coordinates. If this is the reason, please complete step 10 first.
 
 ## Step 6
-1.  Adjusting the Focus  of the Top Camera  . https://youtu.be/P4USYtvl7yI. 
- Both cameras are manually focused. Please use your fingers to rotate the lens directly until you can clearly see the text on the demo PCB on the computer screen. 
+1.  Adjusting the Focus  of the Top Camera  . https://youtu.be/P4USYtvl7yI. \
+Both cameras are manually focused. Please use your fingers to rotate the lens directly until you can clearly see the text on the demo PCB on the computer screen. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-D1106-1.jpg" width="800" alt="alt">
 
 ## Step 7
