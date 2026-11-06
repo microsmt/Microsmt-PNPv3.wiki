@@ -34,6 +34,8 @@ Both cameras are manually focused. Please use your fingers to rotate the lens di
 
 ## Step 9
 1.  Adjust N1 and N2 to the same zero point   . https://youtu.be/P4USYtvl7yI .\
+* Every time you power on the machine, because the Z-axis motor's default homing direction is counterclockwise, you should ensure that the N2 motor is positioned lower than the N1 motor. If the N2 motor is positioned higher than the N1 motor, the light blocker will not block the optical path of the EESX672, and OpenPnP will not be able to recognize the Z home position. If N1 is lower than N2 due to an illegal power outage, please correct it by hand.
+* Repeatedly adjust the height of the light blocker so that when the Z-axis homes, N1 and N2 are at almost the same height.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-D1106-2.jpg" width="400" alt="alt">
 
 ## Step 10
