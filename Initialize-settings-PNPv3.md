@@ -7,10 +7,10 @@
 1. Software version. OpenPnP software is backward compatible, so please download and install the latest version of OpenPnP.
 
 ## Step 2
-1.  Copy  Configuration Files . https://youtu.be/P4USYtvl7yI
+1.  Copy  Configuration Files . https://youtu.be/P4USYtvl7yI.  Connect your mainboard to the computer via USB, and the mainboard's SD card will appear on your computer. All the accessories are saved on the SD card. If you cannot find them, please email me to request them.
 
 ## Step 3
-1.  Select Camera  . https://youtu.be/P4USYtvl7yI
+1.  Select Camera  . https://youtu.be/P4USYtvl7yI.  Due to bandwidth limitations, the two cameras cannot use the same USB hub. Therefore, you should connect the other devices and one camera to the same USB hub, and connect the other camera directly to the computer. The camera is custom, with a fixed frame rate of 30 fps that is independent of exposure.
 
 ## Step 4
 1.  Select serial port  . https://youtu.be/P4USYtvl7yI
