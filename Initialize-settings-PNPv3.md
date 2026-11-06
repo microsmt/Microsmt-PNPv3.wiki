@@ -45,9 +45,6 @@
 #  Backlash compensation
 1.  Backlash compensation . https://youtu.be/S5SQE79FWlM
 
-#  Backlash compensation
-1.  Backlash compensation . https://youtu.be/S5SQE79FWlM
-
 #  Advanced Camera Calibration
 1.  Advanced Camera Calibration. https://youtu.be/pxEjjD_eYbk
 
