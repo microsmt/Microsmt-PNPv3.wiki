@@ -33,7 +33,7 @@
 12. Y-axis drag chain hook.STL     2pcs \
 13. Y-axis endstop striker.STL      1pcs \
 14. Y-axis endstop switch Fixing plate.STL    1pcs \
-15. Z-axis endstop striker.STL       1pcs \
+15. Z-axis light  blocker.STL       1pcs \
 16. Z-axis motor cover plate.STL      1pcs \
 17. AC power socket board.STL      1pcs \
 18. MEGA2560 BOX.STL     1pcs \
