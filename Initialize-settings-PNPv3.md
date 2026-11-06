@@ -2,7 +2,7 @@
 1. After completing the frame and electrical assembly, this document tells us how to complete the OpenPnP software setup, with the goal of getting the PNP ready to work properly.
 2. Before you are fully familiar with OpenPnP, please follow our manual to debug your PNPv3. Do not try to configure OpenPnP from scratch, and there is no need to refer to the Issues and Solutions Tab. If you encounter a problem you cannot understand, the best solution is to ask in our Discord community.
 3. The video is a very important reference.https://youtu.be/P4USYtvl7yI
-
+4. If your machine exhibits some hard-to-explain phenomena due to an improper shutdown, turning it off and on again will not restore it. Only by pressing the reset button on the motherboard to completely clear its memory will it return to its original normal state.
 
 ## Step 1  
 1. Software version. 
