@@ -50,14 +50,15 @@
 1.  Set up automatic nozzle changing  . https://youtu.be/q9IG0EXroBk
 
 #  Camera Lens Calibration
-1.  Camera Lens Calibration . https://youtu.be/GvGhAD6_fjw
+1.  Please refer to the video.  https://youtu.be/GvGhAD6_fjw
 * Download and print the Calibration card here. Scale it down so that it is smaller than the demo board. https://github.com/microsmt/Microsmt-PNPv3/blob/main/Calibration%20card.png
 
 #  Backlash compensation
-1.  Please read  [Backlash Compensation and Camera Calibration](https://github.com/microsmt/Microsmt-PNPv3/blob/main/Backlash%20Compensation%20and%20Camera%20Calibration.pdf) carefully. 
-https://youtu.be/S5SQE79FWlM
+1. Please refer to the video. https://youtu.be/S5SQE79FWlM
+* Please read  [Backlash Compensation and Camera Calibration](https://github.com/microsmt/Microsmt-PNPv3/blob/main/Backlash%20Compensation%20and%20Camera%20Calibration.pdf).
+
 
 #  Advanced Camera Calibration
-1.  Advanced Camera Calibration. https://youtu.be/pxEjjD_eYbk
-
+1.  Please refer to the video. https://youtu.be/pxEjjD_eYbk
+* Please read  [Backlash Compensation and Camera Calibration](https://github.com/microsmt/Microsmt-PNPv3/blob/main/Backlash%20Compensation%20and%20Camera%20Calibration.pdf).
 
