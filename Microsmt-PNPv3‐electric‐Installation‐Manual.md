@@ -156,6 +156,10 @@ connection.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-24-4.jpg" width="800" alt="alt">
 
 
+## Step 18
+1. The latest installation demonstration of the coordinate zero point, bottom camera, and CP45 nozzle rack.
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1106-1.jpg" width="800" alt="alt">
+
 ## END
 
 
