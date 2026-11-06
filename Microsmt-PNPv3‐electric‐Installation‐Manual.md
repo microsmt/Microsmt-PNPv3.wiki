@@ -77,7 +77,7 @@
 
 ## Step 7.1  
 1. Installation of the upgraded low-noise vacuum pump.
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8-7-1.jpg)" width="500" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8-7-1.jpg" width="500" alt="alt">
 
 ## Step 8
 1. Install feeder controller MEGA2560 . 
