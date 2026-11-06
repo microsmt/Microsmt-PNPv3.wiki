@@ -54,7 +54,7 @@
 * Download and print the Calibration card here. Scale it down so that it is smaller than the demo board. https://github.com/microsmt/Microsmt-PNPv3/blob/main/Calibration%20card.png
 
 #  Backlash compensation
-1.  Please read the documentation carefully. https://github.com/microsmt/Microsmt-PNPv3/blob/main/Backlash%20Compensation%20and%20Camera%20Calibration.pdf
+1.  Please read  [Backlash Compensation and Camera Calibration](https://github.com/microsmt/Microsmt-PNPv3/blob/main/Backlash%20Compensation%20and%20Camera%20Calibration.pdf) carefully. 
 https://youtu.be/S5SQE79FWlM
 
 #  Advanced Camera Calibration
