@@ -75,6 +75,10 @@
 1. Install AC power socket,MW Switching Power Supply, vacuum pump.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8-12.jpg" width="800" alt="alt">
 
+## Step 7.1  
+1. Installation of the upgraded low-noise vacuum pump.
+<img src="pnpv3-E1103-8-7-1.jpg" width="500" alt="alt">
+
 ## Step 8
 1. Install feeder controller MEGA2560 . 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-11.jpg" width="800" alt="alt">
@@ -133,7 +137,7 @@ Tip:  Please refer to the video to place cable.
 
 
 ## Step 14 
-1.Install Z-axis endstop  striker. 
+1.Install Z-axis light blocker. 
 Tip:  Please refer to the video to place cable. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-21-1.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-21-2.jpg" width="800" alt="alt">
