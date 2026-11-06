@@ -36,3 +36,19 @@
 ## Step 11
 1.  Import  Demo board  v2.brd  . https://youtu.be/P4USYtvl7yI
 
+## Step 12
+1.  Set up automatic nozzle changing  . https://youtu.be/q9IG0EXroBk
+
+#  Camera Lens Calibration
+1.  Camera Lens Calibration . https://youtu.be/GvGhAD6_fjw
+
+#  Backlash compensation
+1.  Backlash compensation . https://youtu.be/S5SQE79FWlM
+
+#  Backlash compensation
+1.  Backlash compensation . https://youtu.be/S5SQE79FWlM
+
+#  Advanced Camera Calibration
+1.  Advanced Camera Calibration. https://youtu.be/pxEjjD_eYbk
+
+
