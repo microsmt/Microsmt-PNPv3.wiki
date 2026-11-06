@@ -144,7 +144,7 @@ Tip:  Please refer to the video to place cable.
 
 ## Step 16
 1.Connect all cables to the motherboard.\
-Tip 1: You need to read the motherboard manual to complete this step. \
+Tip 1: You need to read the motherboard manual to complete this step.  [motherboard manual](https://github.com/microsmt/Microsmt-PNPv3/blob/main/microsmt_pnpboard_v1.7_manual%2020241129.pdf) \
 Tip 2: 24VDC has reverse connection protection, you don't have to worry about reverse 
 connection. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-23-1.jpg" width="800" alt="alt">
