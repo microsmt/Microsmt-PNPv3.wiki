@@ -33,7 +33,8 @@ Both cameras are manually focused. Please use your fingers to rotate the lens di
 1.  Calculate the offset between the top camera and nozzle N2   . https://youtu.be/P4USYtvl7yI
 
 ## Step 9
-1.  Adjust N1 and N2 to the same zero point   . https://youtu.be/P4USYtvl7yI .
+1.  Adjust N1 and N2 to the same zero point   . https://youtu.be/P4USYtvl7yI .\
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-D1106-2.j" width="400" alt="alt">
 
 ## Step 10
 1.  Calculate the pixel length of the bottom camera   . https://youtu.be/P4USYtvl7yI
