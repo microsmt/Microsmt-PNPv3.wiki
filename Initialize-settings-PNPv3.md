@@ -19,8 +19,8 @@
 1.  Attempt to return to zero   . https://youtu.be/P4USYtvl7yI
 
 ## Step 6
-1.  Adjusting the Focus  of the Top Camera  . https://youtu.be/P4USYtvl7yI.  Both cameras are manually focused. Please use your fingers to rotate the lens directly until you can clearly see the text on the demo PCB on the computer screen. \
-<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8-12.jpg" width="800" alt="alt">
+1.  Adjusting the Focus  of the Top Camera  . https://youtu.be/P4USYtvl7yI.  Both cameras are manually focused. Please use your fingers to rotate the lens directly until you can clearly see the text on the demo PCB on the computer screen. 
+<img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1106-1.jpg" width="800" alt="alt">
 
 ## Step 7
 1.  Calculate the offset between the top camera and nozzle N1  . https://youtu.be/P4USYtvl7yI
