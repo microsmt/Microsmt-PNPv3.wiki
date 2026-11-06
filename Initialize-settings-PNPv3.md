@@ -3,6 +3,7 @@
 2. Before you are fully familiar with OpenPnP, please follow our manual to debug your PNPv3. Do not try to configure OpenPnP from scratch, and there is no need to refer to the Issues and Solutions Tab. If you encounter a problem you cannot understand, the best solution is to ask in our Discord community.
 3. The video is a very important reference.https://youtu.be/P4USYtvl7yI
 
+
 ## Step 1  
 1. Software version. 
 * OpenPnP software is backward compatible, so please download and install the latest version of OpenPnP.
@@ -53,7 +54,8 @@
 * Download and print the Calibration card here. Scale it down so that it is smaller than the demo board. https://github.com/microsmt/Microsmt-PNPv3/blob/main/Calibration%20card.png
 
 #  Backlash compensation
-1.  Backlash compensation . https://youtu.be/S5SQE79FWlM
+1.  Please read the documentation carefully. https://github.com/microsmt/Microsmt-PNPv3/blob/main/Backlash%20Compensation%20and%20Camera%20Calibration.pdf
+https://youtu.be/S5SQE79FWlM
 
 #  Advanced Camera Calibration
 1.  Advanced Camera Calibration. https://youtu.be/pxEjjD_eYbk
