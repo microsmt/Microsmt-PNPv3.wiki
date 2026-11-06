@@ -6,7 +6,7 @@ This document explains how to install the PNPv3.
 * [Microsmt-Backlash Compensation and Camera Calibration ](https://github.com/microsmt/Microsmt-PNPv3/blob/main/Backlash%20Compensation%20and%20Camera%20Calibration.pdf)
 
 # Microsmt-PNPv3 initialization
- This document explains how to How to configure OpenPnP so that PNPv3 can work.  Please also refer to the video [text](https://youtu.be/P4USYtvl7yI)
+ This document explains how to How to configure OpenPnP so that PNPv3 can work.  Please also refer to the [video](https://youtu.be/P4USYtvl7yI)
 
 # Bing-feeder Documentation
 * [Bing-feeder-V3-Installation-Manual](https://github.com/microsmt/Bing-feeder/wiki/Bing-feeder-V3-Installation-Manual)
