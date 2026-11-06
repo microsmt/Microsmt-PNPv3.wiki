@@ -7,10 +7,12 @@
 1. Software version. OpenPnP software is backward compatible, so please download and install the latest version of OpenPnP.
 
 ## Step 2
-1.  Copy  Configuration Files . https://youtu.be/P4USYtvl7yI.  Connect your mainboard to the computer via USB, and the mainboard's SD card will appear on your computer. All the accessories are saved on the SD card. If you cannot find them, please email me to request them.
+1.  Copy  Configuration Files . https://youtu.be/P4USYtvl7yI.  
+Connect your mainboard to the computer via USB, and the mainboard's SD card will appear on your computer. All the accessories are saved on the SD card. If you cannot find them, please email me to request them.
 
 ## Step 3
-1.  Select Camera  . https://youtu.be/P4USYtvl7yI.  Due to bandwidth limitations, the two cameras cannot use the same USB hub. Therefore, you should connect the other devices and one camera to the same USB hub, and connect the other camera directly to the computer. The camera is custom, with a fixed frame rate of 30 fps that is independent of exposure.
+1.  Select Camera  . https://youtu.be/P4USYtvl7yI.  
+Due to bandwidth limitations, the two cameras cannot use the same USB hub. Therefore, you should connect the other devices and one camera to the same USB hub, and connect the other camera directly to the computer. The camera is custom, with a fixed frame rate of 30 fps that is independent of exposure.
 
 ## Step 4
 1.  Select serial port  . https://youtu.be/P4USYtvl7yI
@@ -21,7 +23,7 @@
 
 ## Step 6
 1.  Adjusting the Focus  of the Top Camera  . https://youtu.be/P4USYtvl7yI. 
-2.  Both cameras are manually focused. Please use your fingers to rotate the lens directly until you can clearly see the text on the demo PCB on the computer screen. 
+Both cameras are manually focused. Please use your fingers to rotate the lens directly until you can clearly see the text on the demo PCB on the computer screen. 
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-D1106-1.jpg" width="800" alt="alt">
 
 ## Step 7
