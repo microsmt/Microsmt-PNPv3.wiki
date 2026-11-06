@@ -6,4 +6,33 @@
 ## Step 1  
 1. Software version. OpenPnP software is backward compatible, so please download and install the latest version of OpenPnP.
 
+## Step 2
+1.  Copy  Configuration Files . https://youtu.be/P4USYtvl7yI
+
+## Step 3
+1.  Select Camera  . https://youtu.be/P4USYtvl7yI
+
+## Step 4
+1.  Select serial port  . https://youtu.be/P4USYtvl7yI
+
+## Step 5
+1.  Attempt to return to zero   . https://youtu.be/P4USYtvl7yI
+
+## Step 6
+1.  Adjusting the Focus  of the Top Camera  . https://youtu.be/P4USYtvl7yI
+
+## Step 7
+1.  Calculate the offset between the top camera and nozzle N1  . https://youtu.be/P4USYtvl7yI
+
+## Step 8
+1.  Calculate the offset between the top camera and nozzle N2   . https://youtu.be/P4USYtvl7yI
+
+## Step 9
+1.  Adjust N1 and N2 to the same zero point   . https://youtu.be/P4USYtvl7yI
+
+## Step 10
+1.  Calculate the pixel length of the bottom camera   . https://youtu.be/P4USYtvl7yI
+
+## Step 11
+1.  Import  Demo board  v2.brd  . https://youtu.be/P4USYtvl7yI
 
