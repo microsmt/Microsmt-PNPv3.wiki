@@ -50,6 +50,7 @@
 
 #  Camera Lens Calibration
 1.  Camera Lens Calibration . https://youtu.be/GvGhAD6_fjw
+* Download and print the Calibration card here. Scale it down so that it is smaller than the demo board. https://github.com/microsmt/Microsmt-PNPv3/blob/main/Calibration%20card.png
 
 #  Backlash compensation
 1.  Backlash compensation . https://youtu.be/S5SQE79FWlM
