@@ -75,7 +75,7 @@
 1. Install AC power socket,MW Switching Power Supply, vacuum pump.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8-12.jpg" width="800" alt="alt">
 
-## Step 7.1  
+## Step 7.1 upgraded low-noise vacuum pump
 1. Installation of the upgraded low-noise vacuum pump.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-8-7-1.jpg" width="500" alt="alt">
 
