@@ -7,9 +7,9 @@
 
 # Print all 3D accessories
 * [Click to download the 3D file](https://github.com/microsmt/Microsmt-PNPv3/blob/main/PNP-V3%20%203D%20_stl%20%20%26%20manual-%20202601107.zip)
-* 2.1 item and 2.2 Item  are alternatives. If your printer is large enough, you can choose 2.1 item.\
-* 8.2 item — used for mounting the Low noise vacuum pump.\  
-* 23 item is not essential .\
+* 2.1 item and 2.2 Item  are alternatives. If your printer is large enough, you can choose 2.1 item.
+* 8.2 item — used for mounting the Low noise vacuum pump. 
+* 23 item is not essential .
 
 
 
