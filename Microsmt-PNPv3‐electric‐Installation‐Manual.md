@@ -144,6 +144,7 @@ Tip:  Please refer to the video to place cable.
 
 ## Step 16
 1.Connect all cables to the motherboard. 
+
 Tip 1: You need to read the motherboard manual to complete this step. 
 Tip 2: 24VDC has reverse connection protection, you don't have to worry about reverse 
 connection. 
