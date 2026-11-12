@@ -44,6 +44,7 @@
 22. CP45 nozzle holder clamps.stl       1pcs \
 23. Mounter cover.STL     1pcs  \
 24. Vertical detection board.STL     1pcs 
+25. Feeder Controller Control Box  1pcs
 ## Step 1 
 1. Install solenoid valve.  
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-E1103-2-8.jpg" width="800" alt="alt">
