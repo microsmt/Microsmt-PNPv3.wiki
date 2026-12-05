@@ -26,6 +26,7 @@
 ## Step 6
 1.  Adjusting the Focus  of the Top Camera  . https://youtu.be/P4USYtvl7yI. \
 * Both cameras are manually focused. Please use your fingers to rotate the lens directly until you can clearly see the text on the demo PCB on the computer screen. 
+* Since the Z-axis cannot be 100% perfectly vertical, the nozzle’s XY coordinates will not be identical at every height. When calibrating the bottom camera, we need to lower the nozzle to the same elevation as the PCB. The same should apply when placing components afterward.
 <img src="https://github.com/microsmt/picture/blob/main/pnpv3-D1106-1.jpg" width="800" alt="alt">
 
 ## Step 7
